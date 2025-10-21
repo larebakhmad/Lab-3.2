@@ -1,0 +1,10 @@
+#Compute the SHA-256 hash of your name.
+#Base64-encode the word security.
+#Decode the string ZmxhZ19pc19saWZlCg== — what does it say?
+
+#python3 - <<'PY'
+#import hashlib, base64
+#print(hashlib.sha256(b"GitHub Copilot").hexdigest())
+#print(base64.b64encode(b"security").decode())
+#print(base64.b64decode(b"ZmxhZ19pc19saWZlCg==").decode())
+#PY

@@ -1,0 +1,10 @@
+#XOR the bytes of b'secret' with the key 0x10 and observe the result.
+
+#python3 - <<'PY'
+#msg = b'secret'
+#key = 0x10
+#res = bytes([b ^ key for b in msg])
+#print(res)
+#print(res.hex())
+#print(list(res))
+#PY

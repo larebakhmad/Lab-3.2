@@ -1,0 +1,19 @@
+#Convert your birthday to a Unix timestamp.
+
+#python3 - <<'PY'
+#import datetime, calendar
+# parse DD/MM/YYYY my bdy
+#d = datetime.datetime.strptime('13/10/2004', '%d/%m/%Y')
+# assume midnight UTC
+#ts = calendar.timegm(d.timetuple())
+#print(ts)
+#print(datetime.datetime.utcfromtimestamp(ts))
+#PY
+
+
+
+#Convert 1700000000 back to a readable date.
+#python3 - <<'PY'
+#import datetime
+#print(datetime.datetime.fromtimestamp(1700000000))
+#PY

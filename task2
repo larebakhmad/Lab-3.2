@@ -1,0 +1,7 @@
+#python3 -c "print(int('ff',16))"
+#python3 -c "print(chr(0x41))"
+
+
+#Convert the binary 0b11110000 to decimal.
+#What is the hex value of ASCII 'Z'?
+#python3 - <<'PY' print(int('0b11110000', 2)) print(hex(ord('Z'))) PY
