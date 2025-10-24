@@ -1,0 +1,3 @@
+# Write a one-liner to print your system’s hostname and kernel version.
+
+#python -c "import socket,platform; print(f'{socket.gethostname()} {platform.uname().release}')"

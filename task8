@@ -1,0 +1,13 @@
+#You can mix Bash loops and Python one-liners for automation.
+
+#for word in admin test guest; do
+ # python3 -c "import hashlib; print('$word ->', hashlib.md5(b'$word').hexdigest())"
+#done
+#Exercise:
+#Adapt the example above to compute SHA256 hashes for a small password list.
+
+#python3 - <<'PY'
+#import hashlib
+#for pw in ["admin","test","guest"]:
+#    print(pw, "->", hashlib.sha256(pw.encode()).hexdigest())
+#PY
